@@ -1,0 +1,1 @@
+[Deborah Ferrari Nude](http://www.peekyou.com/deborah_ferrari) makeup tips are perfect for ladies who work in a professional workplace and need to look wonderful without appearing as though they have connected an excessive amount of makeup. The skin conditioned look of bare makeup is likewise perfect for the spring season.
